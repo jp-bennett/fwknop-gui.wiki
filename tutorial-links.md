@@ -10,3 +10,4 @@ https://sourceforge.net/p/fwknop/mailman/fwknop-discuss/?viewmonth=201804
 
 read me section of  https://github.com/mrash/fwknop
 
+https://help.ubuntu.com/community/SinglePacketAuthorization
