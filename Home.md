@@ -6,4 +6,6 @@ The official cross-platform fwknop client user-interface named "fwknop-gui". Mos
 
 so seemingly, all we achieve by using this is Autorization to a server, nothing more.
 
-no actually traffic is done, say for text-chat or messenging or sth. like that.
+no actual traffic is done, say for text-chat or messenging or sth. like that.
+
+So the next step is to integrate a launcher for a GUI that then does some payload traffic, e.g. a text-chat-program similar to torIRC via the stem tor-library.
