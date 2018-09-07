@@ -2,7 +2,7 @@
 
 **fwknop** -C, --server-cmd ## Specify a command that the fwknop server will execute on behalf of the fwknop client
 
-anyone done it yet? Like run a GUI via fltk-dialog-AppImage so people can send each other some stuff
+anyone done it yet? Like run a GUI via fltk-dialog-AppImage so people can send each other some stuff. Like if 2 ppl each run a fwknop and a fwknopd, then they can send chat pop-up-windows to each other. 
 
 ***
 
