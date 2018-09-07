@@ -4,11 +4,18 @@ The most effective and easiest way to use fwknop is to have the client generate 
 
 we run the client like so to generate encryption and HMAC keys:
 
+***
+
 fwknop -A tcp/22 --use-hmac -R -D 2.2.2.2 --key-gen --save-rc-stanza --verbose
 
 [+] Wrote Rijndael and HMAC keys to rc file: /home/user/.fwknoprc
 
 
+***
+
+
+
+The most common usage of fwknop is to gain access to SSH running on a remote system that has the fwknopd daemon deployed along with a default-drop firewall policy.
 
 
 
