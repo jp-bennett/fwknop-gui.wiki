@@ -3,3 +3,7 @@ We need a real simple intro how to make practical use of this, with full adresse
 this is the graphical client for sending SPA knocks to fwknopd:
 
 The official cross-platform fwknop client user-interface named "fwknop-gui". Most major client-side SPA modes are supported including NAT requests, HMAC and Rijndael keys (GnuPG is not yet supported), fwknoprc stanza saving, and more.
+
+so seemingly, all we achieve by using this is Autorization to a server, nothing more.
+
+no actually traffic is done, say for text-chat or messenging or sth. like that.
