@@ -1,8 +1,6 @@
 Linux build hiccups:
 
-around line 64 man 
-
- build.make  man 
+around line 64 man in "build.make"  :
 
 fwknop-gui.8: ../fwknop-gui.8.asciidoc
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/mnt/p2/BM/1packKnok/GUI/fwknop-gui-master/bui/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building manpage /mnt/p2/BM/1packKnok/GUI/fwknop-gui-master/bui/fwknop-gui.8"
