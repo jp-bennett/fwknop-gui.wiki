@@ -1,6 +1,4 @@
-We need a real simple intro how to make practical use of this.
-
-with full adresses and keys and what not.
+We need a real simple intro how to make practical use of this, with full adresses and keys and explain motivation for each step for complete newbies.
 
 
 
