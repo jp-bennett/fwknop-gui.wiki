@@ -1,5 +1,7 @@
 quick start: http://www.cipherdyne.org/fwknop/docs/fwknop-tutorial.html#quick-start
 
+disadvantages (rarely talked about here)  https://en.wikipedia.org/wiki/Port_knocking#Disadvantages
+
 http://www.cipherdyne.org/fwknop/docs/fwknop-tutorial.html
 
 http://www.cipherdyne.org/fwknop/docs/features.html
